@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
+import { modalService } from '@/services/modalService.ts';
+import ResultModal from '@/components/ResultModal.vue';
 import BaseInput from '@/components/BaseInput.vue';
 import ValidationError from '@/components/ValidationError.vue';
 import { fillCellItemByIndex, getRandomCellIndex } from '@/helpers/game.helpers.ts';
@@ -73,7 +75,7 @@ const handleTimeout = (): void => {
 
 const startRound = (): void => {
     if (winner.value) {
-        // void openModal(winner()!);
+        openModal();
         return;
     }
 
@@ -90,6 +92,14 @@ const clearTimer = (): void => {
         clearTimeout(timeout);
         timeout = null;
     }
+};
+
+const openModal = (): void => {
+    modalService.open(ResultModal, { winner: winner.value }).then((result) => {
+        if (result) {
+            startGame();
+        }
+    });
 };
 </script>
 

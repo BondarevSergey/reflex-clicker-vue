@@ -1,30 +1,22 @@
-# reflex-clicker-vue
+# Reflex Clicker game (on Vue)
 
-This template should help get you started developing with Vue 3 in Vite.
+![demo.jpg](demo/demo.jpg)
 
-## Recommended IDE Setup
+## Description of the task
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Create a simple mini-game on Vue where the player tries to click by active cell. A user gets one point if he clicks on a yellow cell. Computer gets point if user doesn't click on active cell. The game ends when the player or computer gets 10 points. Before start user can change time until a yellow cell appears.
 
-## Recommended Browser Setup
+## Development information
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+This project is on Vue (version 3.5.26). Recommended version of Node.js is ^18.13.0 (v22.14.0 was used by development).
 
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
+There were implemented Eslint, Prettier and Husky as basic tools setup for all my projects.
 
 ## Project Setup
 
+You can clone the project by link: https://github.com/BondarevSergey/reflex-clicker-vue.git
+
+### Install dependencies
 ```sh
 npm install
 ```
@@ -39,10 +31,4 @@ npm run dev
 
 ```sh
 npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
 ```
